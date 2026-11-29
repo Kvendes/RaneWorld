@@ -875,6 +875,15 @@
       "type": "bitmap"
     },
     {
+      "ascent": 7,
+      "chars": [
+        ""
+      ],
+      "file": "reallyworld:font/icon_snowflake.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
       "ascent": 17,
       "chars": [
         "﬍"
