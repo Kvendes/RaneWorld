@@ -1,6 +1,122 @@
 {
   "providers": [
     {
+      "advances": {
+        "": -8,
+        "": -1,
+        "": -177
+      },
+      "type": "space"
+    },
+    {
+      "ascent": 13,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/0_0.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -19,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/0_1.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -51,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/0_2.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -83,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/0_3.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 13,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/1_0.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -19,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/1_1.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -51,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/1_2.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -83,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/1_3.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 13,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/2_0.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -19,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/2_1.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -51,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/2_2.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": -83,
+      "chars": [
+        ""
+      ],
+      "file": "corvin:ui/2_3.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
       "file": "minecraft:negative_spaces.ttf",
       "oversample": 1,
       "shift": [
@@ -929,23 +1045,23 @@
       "type": "bitmap"
     },
     {
-      "type": "bitmap",
-      "file": "ranewinter:bossbar/winter_banner.png",
       "ascent": 20,
-      "height": 52,
       "chars": [
         ""
-      ]
+      ],
+      "file": "ranewinter:bossbar/winter_banner.png",
+      "height": 52,
+      "type": "bitmap"
     },
     {
-      "type": "bitmap",
-      "file": "reallyworld:font/prefix_newyear.png",
       "ascent": 8,
-      "height": 10,
       "chars": [
         "",
         ""
-      ]
+      ],
+      "file": "reallyworld:font/prefix_newyear.png",
+      "height": 10,
+      "type": "bitmap"
     }
   ]
 }
