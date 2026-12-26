@@ -1,0 +1,12 @@
+{
+ "subtitles.shahedevents.engine": "Жужжит мотор шахеда",
+ "subtitles.shahedevents.fpv": "Жужжит FPV-дрон",
+ "subtitles.shahedevents.sputter": "Глохнет подбитый мотор",
+ "subtitles.shahedevents.pvo_launch": "Пуск ракеты",
+ "subtitles.shahedevents.explosion": "Взрыв",
+ "subtitles.shahedevents.explosion_far": "Далёкий взрыв",
+ "subtitles.shahedevents.siren": "Воздушная тревога",
+ "subtitles.shahedevents.radio": "Рация командира",
+ "subtitles.shahedevents.battery": "Батарея садится",
+ "subtitles.shahedevents.supply": "Сброс снабжения"
+}

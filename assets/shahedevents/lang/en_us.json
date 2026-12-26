@@ -1,0 +1,12 @@
+{
+ "subtitles.shahedevents.engine": "Drone engine buzzes",
+ "subtitles.shahedevents.fpv": "FPV drone whines",
+ "subtitles.shahedevents.sputter": "Damaged engine sputters",
+ "subtitles.shahedevents.pvo_launch": "Missile launches",
+ "subtitles.shahedevents.explosion": "Explosion",
+ "subtitles.shahedevents.explosion_far": "Distant explosion",
+ "subtitles.shahedevents.siren": "Air raid siren",
+ "subtitles.shahedevents.radio": "Commander radio",
+ "subtitles.shahedevents.battery": "Battery low",
+ "subtitles.shahedevents.supply": "Supply drop"
+}

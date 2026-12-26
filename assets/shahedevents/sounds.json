@@ -1,0 +1,100 @@
+{
+ "engine": {
+  "sounds": [
+   {
+    "name": "shahedevents:engine",
+    "attenuation_distance": 96
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.engine"
+ },
+ "fpv": {
+  "sounds": [
+   {
+    "name": "shahedevents:fpv_motor",
+    "attenuation_distance": 48
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.fpv"
+ },
+ "sputter": {
+  "sounds": [
+   {
+    "name": "shahedevents:sputter",
+    "attenuation_distance": 80
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.sputter"
+ },
+ "pvo_launch": {
+  "sounds": [
+   {
+    "name": "shahedevents:pvo_launch",
+    "attenuation_distance": 128
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.pvo_launch"
+ },
+ "explosion_near": {
+  "sounds": [
+   {
+    "name": "shahedevents:explosion_near1",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "shahedevents:explosion_near2",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "shahedevents:explosion_near3",
+    "attenuation_distance": 64
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.explosion"
+ },
+ "explosion_far": {
+  "sounds": [
+   {
+    "name": "shahedevents:explosion_far",
+    "attenuation_distance": 320
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.explosion_far"
+ },
+ "siren": {
+  "sounds": [
+   {
+    "name": "shahedevents:siren",
+    "attenuation_distance": 256
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.siren"
+ },
+ "radio": {
+  "sounds": [
+   {
+    "name": "shahedevents:radio",
+    "attenuation_distance": 16
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.radio"
+ },
+ "battery_low": {
+  "sounds": [
+   {
+    "name": "shahedevents:battery_low",
+    "attenuation_distance": 16
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.battery"
+ },
+ "supply_drop": {
+  "sounds": [
+   {
+    "name": "shahedevents:supply_drop",
+    "attenuation_distance": 64
+   }
+  ],
+  "subtitle": "subtitles.shahedevents.supply"
+ }
+}
