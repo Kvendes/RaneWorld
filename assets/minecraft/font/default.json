@@ -1062,6 +1062,42 @@
       "file": "reallyworld:font/prefix_newyear.png",
       "height": 10,
       "type": "bitmap"
+    },
+    {
+      "ascent": 8,
+      "chars": [
+        ""
+      ],
+      "file": "raneworld:font/santa.png",
+      "height": 10,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 8,
+      "chars": [
+        "ꕥ"
+      ],
+      "file": "raneworld:font/santa.png",
+      "height": 10,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 8,
+      "chars": [
+        ""
+      ],
+      "file": "raneworld:font/yeti.png",
+      "height": 10,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 8,
+      "chars": [
+        "ꕤ"
+      ],
+      "file": "raneworld:font/yeti.png",
+      "height": 10,
+      "type": "bitmap"
     }
   ]
 }
